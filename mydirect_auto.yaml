@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-11-29 04:35:09
+# updated: 2026-11-30 02:55:08
   # ===== 国内服务器 =====
   - '+.assets-cdn.salesmartly.com'  # 已生效
   - '+.cdn.fangyuanxiaozhan.com'  # 已生效
@@ -12,6 +12,7 @@ payload:
   - '+.resource-cdn.obsbothk.com'  # 已生效
   - '+.s1.tc.bing.net'  # 已生效
   - '+.srz.salesmartly.com'  # 已生效
+  - '+.stat.tominlab.com'  # 已生效
   - '+.summary.tianli0.top'  # 已生效
   - '+.www.cloudplayplus.com'  # 已生效
   - '+.www.litepan.top'  # 已生效
@@ -28,6 +29,7 @@ payload:
   - '+.0353655954175547.hostedstatus.com'  # 已生效
   - '+.0p7kx4xkmm7g9yjr.click.mailersend.net'  # 已生效
   - '+.a-ring-fallback.msedge.net'  # 已生效
+  - '+.a-ring.msedge.net'  # 已生效
   - '+.aa015h6buqvih86i1.api.met.no'  # 已生效
   - '+.analytics.cloudc.one'  # 已生效
   - '+.api.nuget.org'  # 已生效
@@ -44,11 +46,7 @@ payload:
   - '+.c.vialoops.com'  # 已生效
   - '+.cdn.evgnet.com'  # 已生效
   - '+.cdn.fonts.net'  # 已生效
-  - '+.cdn.mcauto-images-production.sendgrid.net'  # 已生效
   - '+.cdn.ohmyposh.dev'  # 已生效
-  - '+.cdn3.ldstatic.com'  # 已生效
-  - '+.certumdvtlsg2r39ca.repository.certum.pl'  # 已生效
-  - '+.cid.v2ex.pro'  # 已生效
   - '+.code.jquery.com'  # 已生效
   - '+.collect.soku.ai'  # 已生效
   - '+.config.edge.skype.com'  # 已生效
@@ -56,12 +54,11 @@ payload:
   - '+.dc.services.visualstudio.com'  # 已生效
   - '+.de1.api.radio-browser.info'  # 已生效
   - '+.displaycatalog.mp.microsoft.com'  # 已生效
-  - '+.dlcdnwebimgs.asus.com'  # 已生效
   - '+.dns.iroh.link'  # 已生效
   - '+.download.calibre-ebook.com'  # 已生效
   - '+.download.qt.io'  # 已生效
   - '+.ev2-ring.msedge.net'  # 已生效
-  - '+.fb-unicast.msedge.net'  # 已生效
+  - '+.eventflow.citrolabs.ai'  # 已生效
   - '+.fema-femadata.s3.amazonaws.com'  # 已生效
   - '+.forms-na1.hsforms.com'  # 已生效
   - '+.ftp.jaist.ac.jp'  # 已生效
@@ -71,6 +68,10 @@ payload:
   - '+.img.subhd.me'  # 已生效
   - '+.index.crates.io'  # 已生效
   - '+.io.tradingeconomics.com'  # 已生效
+  - '+.js.clrt.ai'  # 已生效
+  - '+.knowledge.broadcom.com'  # 已生效
+  - '+.lamr-prod-tpbi-tunicast.msedge.net'  # 已生效
+  - '+.lfs.cnb.build'  # 已生效
   - '+.ln-ring.msedge.net'  # 已生效
   - '+.login.live.com'  # 已生效
   - '+.login.microsoftonline.com'  # 已生效
@@ -80,11 +81,7 @@ payload:
   - '+.meta.appinn.net'  # 已生效
   - '+.mobile.events.data.microsoft.com'  # 已生效
   - '+.mobile.pipe.aria.microsoft.com'  # 已生效
-  - '+.mr-prod-t.msedge.net'  # 已生效
-  - '+.msdl.microsoft.com'  # 已生效
   - '+.musicbrainz.emby.tv'  # 已生效
-  - '+.mwservice.asus.com'  # 已生效
-  - '+.oneclient.sfx.ms'  # 已生效
   - '+.oneocsp.microsoft.com'  # 已生效
   - '+.outlook.office365.com'  # 已生效
   - '+.overturemaps-us-west-2.s3.us-west-2.amazonaws.com'  # 已生效
@@ -93,28 +90,26 @@ payload:
   - '+.productionresultssa16.blob.core.windows.net'  # 已生效
   - '+.productionresultssa17.blob.core.windows.net'  # 已生效
   - '+.productionresultssa2.blob.core.windows.net'  # 已生效
-  - '+.rog.asus.com'  # 已生效
   - '+.sdk.dv.socure.io'  # 已生效
   - '+.southcentralus-0.in.applicationinsights.azure.com'  # 已生效
   - '+.stat.nodeseek.org'  # 已生效
   - '+.static.rust-lang.org'  # 已生效
   - '+.static.rutracker.cc'  # 已生效
-  - '+.static.zdassets.com'  # 已生效
   - '+.stats.pseudoyu.com'  # 已生效
   - '+.storage.ko-fi.com'  # 已生效
   - '+.subca.repository.certum.pl'  # 已生效
   - '+.substrate.office.com'  # 已生效
   - '+.t-ring-fallbacks1.msedge.net'  # 已生效
   - '+.teams-ring.msedge.net'  # 已生效
-  - '+.techdocs.broadcom.com'  # 已生效
   - '+.telemetry.visualstudio.microsoft.com'  # 已生效
   - '+.tiles.satellitemap.space'  # 已生效
   - '+.treaty-six-luggage-inf.trycloudflare.com'  # 已生效
   - '+.update.code.visualstudio.com'  # 已生效
   - '+.updates.bbplayer.roitium.com'  # 已生效
+  - '+.us-assets.i.posthog.com'  # 已生效
   - '+.us.i.posthog.com'  # 已生效
   - '+.us.posthog.com'  # 已生效
-  - '+.use1-1.relay.n0.iroh.link'  # 已生效
+  - '+.usw1-1.relay.n0.iroh.link'  # 已生效
   - '+.vcsa.telemetry.broadcom.com'  # 已生效
   - '+.vip.freedidi.com'  # 已生效
   - '+.vsblobprodscussu5shard42.blob.core.windows.net'  # 已生效
@@ -136,14 +131,12 @@ payload:
   - 'ko-fi.com'  # 已生效
   - 'lcstp.com'  # 已生效
   - 'libernt.com'  # 已生效
-  - 'linkclose.com'  # 已生效
   - 'loll.cc'  # 已生效
   - 'packagecontrol.io'  # 已生效
   - 'picsum.photos'  # 已生效
   - 'release-argus.io'  # 已生效
   - 'satellitemap.space'  # 已生效
   - 'seatable.com'  # 已生效
-  - 'seeduck.cc'  # 已生效
   - 'sidhub.cc'  # 已生效
   - 'thedeepestsite.com'  # 已生效
   - 'vpsboy.top'  # 已生效
