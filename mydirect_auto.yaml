@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-11-30 02:55:08
+# updated: 2026-12-01 04:05:18
   # ===== 国内服务器 =====
   - '+.assets-cdn.salesmartly.com'  # 已生效
   - '+.cdn.fangyuanxiaozhan.com'  # 已生效
@@ -34,7 +34,6 @@ payload:
   - '+.analytics.cloudc.one'  # 已生效
   - '+.api.nuget.org'  # 已生效
   - '+.api.tmdb.org'  # 已生效
-  - '+.api.trycloudflare.com'  # 已生效
   - '+.api2.satellitemap.space'  # 已生效
   - '+.assets.plex.tv'  # 已生效
   - '+.auth.bricsys.com'  # 已生效
@@ -47,9 +46,7 @@ payload:
   - '+.cdn.evgnet.com'  # 已生效
   - '+.cdn.fonts.net'  # 已生效
   - '+.cdn.ohmyposh.dev'  # 已生效
-  - '+.code.jquery.com'  # 已生效
   - '+.collect.soku.ai'  # 已生效
-  - '+.config.edge.skype.com'  # 已生效
   - '+.contain-newport-hardware-talks.trycloudflare.com'  # 已生效
   - '+.dc.services.visualstudio.com'  # 已生效
   - '+.de1.api.radio-browser.info'  # 已生效
@@ -61,7 +58,6 @@ payload:
   - '+.eventflow.citrolabs.ai'  # 已生效
   - '+.fema-femadata.s3.amazonaws.com'  # 已生效
   - '+.forms-na1.hsforms.com'  # 已生效
-  - '+.ftp.jaist.ac.jp'  # 已生效
   - '+.hao123.yyzq.eu.org'  # 已生效
   - '+.hub.rat.dev'  # 已生效
   - '+.img.email.seatable.com'  # 已生效
@@ -85,6 +81,7 @@ payload:
   - '+.oneocsp.microsoft.com'  # 已生效
   - '+.outlook.office365.com'  # 已生效
   - '+.overturemaps-us-west-2.s3.us-west-2.amazonaws.com'  # 已生效
+  - '+.pic.macked.app'  # 已生效
   - '+.ping.ldstatic.com'  # 已生效
   - '+.productionresultssa0.blob.core.windows.net'  # 已生效
   - '+.productionresultssa16.blob.core.windows.net'  # 已生效
@@ -97,9 +94,9 @@ payload:
   - '+.static.rutracker.cc'  # 已生效
   - '+.stats.pseudoyu.com'  # 已生效
   - '+.storage.ko-fi.com'  # 已生效
-  - '+.subca.repository.certum.pl'  # 已生效
   - '+.substrate.office.com'  # 已生效
   - '+.t-ring-fallbacks1.msedge.net'  # 已生效
+  - '+.t3.mail.adobe.com'  # 已生效
   - '+.teams-ring.msedge.net'  # 已生效
   - '+.telemetry.visualstudio.microsoft.com'  # 已生效
   - '+.tiles.satellitemap.space'  # 已生效
@@ -109,7 +106,6 @@ payload:
   - '+.us-assets.i.posthog.com'  # 已生效
   - '+.us.i.posthog.com'  # 已生效
   - '+.us.posthog.com'  # 已生效
-  - '+.usw1-1.relay.n0.iroh.link'  # 已生效
   - '+.vcsa.telemetry.broadcom.com'  # 已生效
   - '+.vip.freedidi.com'  # 已生效
   - '+.vsblobprodscussu5shard42.blob.core.windows.net'  # 已生效
@@ -124,9 +120,11 @@ payload:
   - '+.www.xdgame.com'  # 已生效
   - '+.www.yunweizatan.com'  # 已生效
   - '+.ye2.c.lencr.org'  # 已生效
+  - '+.yr1.c.lencr.org'  # 已生效
   - 'aka.ms'  # 已生效
   - 'anotherdayu.com'  # 已生效
   - 'freedidi.com'  # 已生效
+  - 'grafana.com'  # 已生效
   - 'javbooks.com'  # 已生效
   - 'ko-fi.com'  # 已生效
   - 'lcstp.com'  # 已生效
@@ -138,6 +136,7 @@ payload:
   - 'satellitemap.space'  # 已生效
   - 'seatable.com'  # 已生效
   - 'sidhub.cc'  # 已生效
+  - 'syncthing.net'  # 已生效
   - 'thedeepestsite.com'  # 已生效
   - 'vpsboy.top'  # 已生效
   - 'xyzyts.com'  # 已生效
