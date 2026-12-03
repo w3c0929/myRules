@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-03 01:45:17
+# updated: 2026-12-04 04:20:08
   # ===== 国内服务器 =====
   - '+.account.windinput.com'  # 已生效
   - '+.api.windinput.com'  # 已生效
@@ -35,7 +35,6 @@ payload:
   - '+.api.github-store.org'  # 已生效
   - '+.api.nuget.org'  # 已生效
   - '+.api.tmdb.org'  # 已生效
-  - '+.api2.satellitemap.space'  # 已生效
   - '+.assets.plex.tv'  # 已生效
   - '+.auth.bricsys.com'  # 已生效
   - '+.av-build-tel-api-v1.avaloniaui.net'  # 已生效
@@ -43,12 +42,12 @@ payload:
   - '+.browser.events.data.microsoft.com'  # 已生效
   - '+.browser.sentry-cdn.com'  # 已生效
   - '+.c-ring.msedge.net'  # 已生效
-  - '+.c.vialoops.com'  # 已生效
   - '+.cdn.citrolabs.ai'  # 已生效
   - '+.cdn.evgnet.com'  # 已生效
   - '+.cdn.fonts.net'  # 已生效
   - '+.cdn.ohmyposh.dev'  # 已生效
-  - '+.collect.soku.ai'  # 已生效
+  - '+.cdn3.ldstatic.com'  # 已生效
+  - '+.config.edge.skype.com'  # 已生效
   - '+.contain-newport-hardware-talks.trycloudflare.com'  # 已生效
   - '+.crl.microsoft.com'  # 已生效
   - '+.dc.services.visualstudio.com'  # 已生效
@@ -57,6 +56,7 @@ payload:
   - '+.dns.iroh.link'  # 已生效
   - '+.download.calibre-ebook.com'  # 已生效
   - '+.download.qt.io'  # 已生效
+  - '+.email-assets.plex.tv'  # 已生效
   - '+.euc1-1.relay.n0.iroh.link'  # 已生效
   - '+.ev2-ring.msedge.net'  # 已生效
   - '+.eventflow.citrolabs.ai'  # 已生效
@@ -66,11 +66,11 @@ payload:
   - '+.geover.prod.do.dsp.mp.microsoft.com'  # 已生效
   - '+.hao123.yyzq.eu.org'  # 已生效
   - '+.hub.rat.dev'  # 已生效
-  - '+.img.email.seatable.com'  # 已生效
   - '+.img.subhd.me'  # 已生效
   - '+.index.crates.io'  # 已生效
   - '+.io.tradingeconomics.com'  # 已生效
   - '+.js.clrt.ai'  # 已生效
+  - '+.kv501.prod.do.dsp.mp.microsoft.com'  # 已生效
   - '+.lfs.cnb.build'  # 已生效
   - '+.ln-ring.msedge.net'  # 已生效
   - '+.login.live.com'  # 已生效
@@ -113,7 +113,6 @@ payload:
   - '+.us.posthog.com'  # 已生效
   - '+.use1-1.relay.n0.iroh.link'  # 已生效
   - '+.usw1-1.relay.n0.iroh.link'  # 已生效
-  - '+.vcsa.telemetry.broadcom.com'  # 已生效
   - '+.vip.freedidi.com'  # 已生效
   - '+.vsblobprodscussu5shard42.blob.core.windows.net'  # 已生效
   - '+.wetransfer.zendesk.com'  # 已生效
