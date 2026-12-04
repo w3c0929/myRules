@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-04 04:20:08
+# updated: 2026-12-05 04:05:00
   # ===== 国内服务器 =====
   - '+.account.windinput.com'  # 已生效
   - '+.api.windinput.com'  # 已生效
@@ -38,6 +38,7 @@ payload:
   - '+.assets.plex.tv'  # 已生效
   - '+.auth.bricsys.com'  # 已生效
   - '+.av-build-tel-api-v1.avaloniaui.net'  # 已生效
+  - '+.billing.dedirock.com'  # 已生效
   - '+.bricscad.octave.com'  # 已生效
   - '+.browser.events.data.microsoft.com'  # 已生效
   - '+.browser.sentry-cdn.com'  # 已生效
@@ -49,7 +50,7 @@ payload:
   - '+.cdn3.ldstatic.com'  # 已生效
   - '+.config.edge.skype.com'  # 已生效
   - '+.contain-newport-hardware-talks.trycloudflare.com'  # 已生效
-  - '+.crl.microsoft.com'  # 已生效
+  - '+.d231yrez0cpae9.cloudfront.net'  # 已生效
   - '+.dc.services.visualstudio.com'  # 已生效
   - '+.de1.api.radio-browser.info'  # 已生效
   - '+.displaycatalog.mp.microsoft.com'  # 已生效
@@ -57,12 +58,13 @@ payload:
   - '+.download.calibre-ebook.com'  # 已生效
   - '+.download.qt.io'  # 已生效
   - '+.email-assets.plex.tv'  # 已生效
-  - '+.euc1-1.relay.n0.iroh.link'  # 已生效
+  - '+.engage.wixapps.net'  # 已生效
   - '+.ev2-ring.msedge.net'  # 已生效
   - '+.eventflow.citrolabs.ai'  # 已生效
   - '+.fema-femadata.s3.amazonaws.com'  # 已生效
   - '+.forms-na1.hsforms.com'  # 已生效
   - '+.fp-afd-crisis.azureedge.net'  # 已生效
+  - '+.geolocation.onetrust.com'  # 已生效
   - '+.geover.prod.do.dsp.mp.microsoft.com'  # 已生效
   - '+.hao123.yyzq.eu.org'  # 已生效
   - '+.hub.rat.dev'  # 已生效
@@ -79,9 +81,9 @@ payload:
   - '+.mcr-ring.msedge.net'  # 已生效
   - '+.media.ko-fi.com'  # 已生效
   - '+.meta.appinn.net'  # 已生效
-  - '+.mobile.events.data.microsoft.com'  # 已生效
   - '+.mobile.pipe.aria.microsoft.com'  # 已生效
   - '+.musicbrainz.emby.tv'  # 已生效
+  - '+.my.microsoftpersonalcontent.com'  # 已生效
   - '+.oneocsp.microsoft.com'  # 已生效
   - '+.outlook.office365.com'  # 已生效
   - '+.overturemaps-us-west-2.s3.us-west-2.amazonaws.com'  # 已生效
@@ -92,6 +94,7 @@ payload:
   - '+.productionresultssa17.blob.core.windows.net'  # 已生效
   - '+.productionresultssa2.blob.core.windows.net'  # 已生效
   - '+.sdk.dv.socure.io'  # 已生效
+  - '+.socialify.git.ci'  # 已生效
   - '+.southcentralus-0.in.applicationinsights.azure.com'  # 已生效
   - '+.stat.nodeseek.org'  # 已生效
   - '+.static.broadcom.com'  # 已生效
@@ -99,7 +102,6 @@ payload:
   - '+.static.rutracker.cc'  # 已生效
   - '+.storage.ko-fi.com'  # 已生效
   - '+.substrate.office.com'  # 已生效
-  - '+.t-ring-fallbacks1.msedge.net'  # 已生效
   - '+.t-ring.msedge.net'  # 已生效
   - '+.t3.mail.adobe.com'  # 已生效
   - '+.teams-ring.msedge.net'  # 已生效
@@ -111,11 +113,8 @@ payload:
   - '+.us-assets.i.posthog.com'  # 已生效
   - '+.us.i.posthog.com'  # 已生效
   - '+.us.posthog.com'  # 已生效
-  - '+.use1-1.relay.n0.iroh.link'  # 已生效
-  - '+.usw1-1.relay.n0.iroh.link'  # 已生效
   - '+.vip.freedidi.com'  # 已生效
   - '+.vsblobprodscussu5shard42.blob.core.windows.net'  # 已生效
-  - '+.wetransfer.zendesk.com'  # 已生效
   - '+.www.bestpractices.dev'  # 已生效
   - '+.www.favicon.vip'  # 已生效
   - '+.www.freedidi.com'  # 已生效
