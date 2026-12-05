@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-04 22:06:40
+# updated: 2026-12-05 23:40:46
   # ===== 国内服务器 =====
   - '+.a1-cn.versuni.plus'  # 已生效
   - '+.acc.eo.nextacgn.com'  # 已生效
@@ -43,13 +43,14 @@ payload:
   - '+.ita.fal.free.deepl.com'  # 已生效
   - '+.jvxpxl.marriott.com'  # 已生效
   - '+.licensing.mp.microsoft.com'  # 已生效
+  - '+.login.live.com'  # 已生效
   - '+.ott.deepl.com'  # 已生效
   - '+.resources.digital-cloud.medallia.eu'  # 已生效
   - '+.sdk.iad-05.braze.com'  # 已生效
-  - '+.snap.licdn.com'  # 已生效
   - '+.sse-ws-p189.apple.com'  # 已生效
   - '+.static.zdassets.com'  # 已生效
   - '+.w.deepl.com'  # 已生效
+  - '+.wetransfer.zendesk.com'  # 已生效
   - '+.wt-prod-useast1-storm.s3.us-east-1.amazonaws.com'  # 已生效
   - '+.www2.deepl.com'  # 已生效
   - 'braze-images.com'  # 已生效
