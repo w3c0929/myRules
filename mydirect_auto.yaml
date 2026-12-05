@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-05 04:05:00
+# updated: 2026-12-05 20:25:17
   # ===== 国内服务器 =====
   - '+.account.windinput.com'  # 已生效
   - '+.api.windinput.com'  # 已生效
@@ -11,7 +11,6 @@ payload:
   - '+.lz.qaiu.top'  # 已生效
   - '+.oauth.litepan.top'  # 已生效
   - '+.plugin-code.salesmartly.com'  # 已生效
-  - '+.s1.tc.bing.net'  # 已生效
   - '+.srz.salesmartly.com'  # 已生效
   - '+.stat.tominlab.com'  # 已生效
   - '+.summary.tianli0.top'  # 已生效
@@ -46,8 +45,8 @@ payload:
   - '+.cdn.citrolabs.ai'  # 已生效
   - '+.cdn.evgnet.com'  # 已生效
   - '+.cdn.fonts.net'  # 已生效
-  - '+.cdn.ohmyposh.dev'  # 已生效
   - '+.cdn3.ldstatic.com'  # 已生效
+  - '+.click.plex.tv'  # 已生效
   - '+.config.edge.skype.com'  # 已生效
   - '+.contain-newport-hardware-talks.trycloudflare.com'  # 已生效
   - '+.d231yrez0cpae9.cloudfront.net'  # 已生效
@@ -72,6 +71,7 @@ payload:
   - '+.index.crates.io'  # 已生效
   - '+.io.tradingeconomics.com'  # 已生效
   - '+.js.clrt.ai'  # 已生效
+  - '+.js.sentry-cdn.com'  # 已生效
   - '+.kv501.prod.do.dsp.mp.microsoft.com'  # 已生效
   - '+.lfs.cnb.build'  # 已生效
   - '+.ln-ring.msedge.net'  # 已生效
@@ -108,6 +108,7 @@ payload:
   - '+.telemetry.visualstudio.microsoft.com'  # 已生效
   - '+.tiles.satellitemap.space'  # 已生效
   - '+.treaty-six-luggage-inf.trycloudflare.com'  # 已生效
+  - '+.update.citrolabs.ai'  # 已生效
   - '+.update.code.visualstudio.com'  # 已生效
   - '+.updates.bbplayer.roitium.com'  # 已生效
   - '+.us-assets.i.posthog.com'  # 已生效
@@ -139,7 +140,6 @@ payload:
   - 'release-argus.io'  # 已生效
   - 'satellitemap.space'  # 已生效
   - 'seatable.com'  # 已生效
-  - 'switchhosts.app'  # 已生效
   - 'syncthing.net'  # 已生效
   - 'thedeepestsite.com'  # 已生效
   - 'vpsboy.top'  # 已生效
