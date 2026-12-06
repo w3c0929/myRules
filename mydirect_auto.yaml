@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-05 20:25:17
+# updated: 2026-12-07 03:00:08
   # ===== 国内服务器 =====
   - '+.account.windinput.com'  # 已生效
   - '+.api.windinput.com'  # 已生效
@@ -30,6 +30,7 @@ payload:
   - '+.0p7kx4xkmm7g9yjr.click.mailersend.net'  # 已生效
   - '+.a-ring-fallback.msedge.net'  # 已生效
   - '+.aa015h6buqvih86i1.api.met.no'  # 已生效
+  - '+.addon.dnslytics.uk'  # 已生效
   - '+.analytics.cloudc.one'  # 已生效
   - '+.api.github-store.org'  # 已生效
   - '+.api.nuget.org'  # 已生效
@@ -39,7 +40,6 @@ payload:
   - '+.av-build-tel-api-v1.avaloniaui.net'  # 已生效
   - '+.billing.dedirock.com'  # 已生效
   - '+.bricscad.octave.com'  # 已生效
-  - '+.browser.events.data.microsoft.com'  # 已生效
   - '+.browser.sentry-cdn.com'  # 已生效
   - '+.c-ring.msedge.net'  # 已生效
   - '+.cdn.citrolabs.ai'  # 已生效
@@ -58,6 +58,7 @@ payload:
   - '+.download.qt.io'  # 已生效
   - '+.email-assets.plex.tv'  # 已生效
   - '+.engage.wixapps.net'  # 已生效
+  - '+.euc1-1.relay.n0.iroh.link'  # 已生效
   - '+.ev2-ring.msedge.net'  # 已生效
   - '+.eventflow.citrolabs.ai'  # 已生效
   - '+.fema-femadata.s3.amazonaws.com'  # 已生效
@@ -81,6 +82,7 @@ payload:
   - '+.mcr-ring.msedge.net'  # 已生效
   - '+.media.ko-fi.com'  # 已生效
   - '+.meta.appinn.net'  # 已生效
+  - '+.mobile.events.data.microsoft.com'  # 已生效
   - '+.mobile.pipe.aria.microsoft.com'  # 已生效
   - '+.musicbrainz.emby.tv'  # 已生效
   - '+.my.microsoftpersonalcontent.com'  # 已生效
@@ -89,6 +91,7 @@ payload:
   - '+.overturemaps-us-west-2.s3.us-west-2.amazonaws.com'  # 已生效
   - '+.pic.javbooks.com'  # 已生效
   - '+.pic.macked.app'  # 已生效
+  - '+.ping.ldstatic.com'  # 已生效
   - '+.productionresultssa0.blob.core.windows.net'  # 已生效
   - '+.productionresultssa16.blob.core.windows.net'  # 已生效
   - '+.productionresultssa17.blob.core.windows.net'  # 已生效
@@ -97,12 +100,10 @@ payload:
   - '+.socialify.git.ci'  # 已生效
   - '+.southcentralus-0.in.applicationinsights.azure.com'  # 已生效
   - '+.stat.nodeseek.org'  # 已生效
-  - '+.static.broadcom.com'  # 已生效
   - '+.static.rust-lang.org'  # 已生效
   - '+.static.rutracker.cc'  # 已生效
   - '+.storage.ko-fi.com'  # 已生效
   - '+.substrate.office.com'  # 已生效
-  - '+.t-ring.msedge.net'  # 已生效
   - '+.t3.mail.adobe.com'  # 已生效
   - '+.teams-ring.msedge.net'  # 已生效
   - '+.telemetry.visualstudio.microsoft.com'  # 已生效
@@ -114,6 +115,8 @@ payload:
   - '+.us-assets.i.posthog.com'  # 已生效
   - '+.us.i.posthog.com'  # 已生效
   - '+.us.posthog.com'  # 已生效
+  - '+.use1-1.relay.n0.iroh.link'  # 已生效
+  - '+.vcsa.telemetry.broadcom.com'  # 已生效
   - '+.vip.freedidi.com'  # 已生效
   - '+.vsblobprodscussu5shard42.blob.core.windows.net'  # 已生效
   - '+.www.bestpractices.dev'  # 已生效
