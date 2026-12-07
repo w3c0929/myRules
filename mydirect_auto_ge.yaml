@@ -1,11 +1,12 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-07 04:25:31
+# updated: 2026-12-07 22:05:48
   # ===== 国内服务器 =====
   - '+.a1-cn.versuni.plus'  # 已生效
   - '+.acc.eo.nextacgn.com'  # 已生效
   - '+.admin.yuanqcx.com'  # 已生效
+  - '+.analysistx.leadscloud.com'  # 已生效
   - '+.api.aixxj.com'  # 已生效
   - '+.api.class.acagrid.com'  # 已生效
   - '+.api.mfcxing.com'  # 已生效
@@ -24,6 +25,7 @@ payload:
   - '+.mscrm-eventstracking.universalbeijingresort.com'  # 已生效
   - '+.oss.mfcxing.com'  # 已生效
   - '+.pclive.xuedianyun.com'  # 已生效
+  - '+.qqeapi.campustop.net'  # 已生效
   - '+.resapi.mxtcloud.net'  # 已生效
   - '+.saas.xuedianyun.com'  # 已生效
   - '+.static.campustop.net'  # 已生效
@@ -34,9 +36,12 @@ payload:
   # ===== 海外服务器 =====
   - '+.6b4124cea14c43f6a2cf9703a784c76a.apm.westeurope.azure.elastic-cloud.com'  # 已生效
   - '+.a-ring-fallback.msedge.net'  # 已生效
+  - '+.cdn.ohmyposh.dev'  # 已生效
+  - '+.collections.mp.microsoft.com'  # 已生效
   - '+.dict.deepl.com'  # 已生效
   - '+.displaycatalog.mp.microsoft.com'  # 已生效
   - '+.dual-s-ring.msedge.net'  # 已生效
+  - '+.ekr.zdassets.com'  # 已生效
   - '+.errortracking.deepl.com'  # 已生效
   - '+.feature-flagging.deepl.com'  # 已生效
   - '+.global-camscanner.onelink.me'  # 已生效
@@ -53,7 +58,6 @@ payload:
   - '+.sse-ws-p189.apple.com'  # 已生效
   - '+.static.zdassets.com'  # 已生效
   - '+.w.deepl.com'  # 已生效
-  - '+.wetransfer.zendesk.com'  # 已生效
   - '+.wt-prod-useast1-storm.s3.us-east-1.amazonaws.com'  # 已生效
   - '+.www2.deepl.com'  # 已生效
   - 'braze-images.com'  # 已生效
