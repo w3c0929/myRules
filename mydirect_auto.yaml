@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-08 03:25:11
+# updated: 2026-12-08 22:00:26
   # ===== 国内服务器 =====
   - '+.account.windinput.com'  # 已生效
   - '+.analysistx.leadscloud.com'  # 已生效
@@ -45,14 +45,13 @@ payload:
   - '+.bricscad.octave.com'  # 已生效
   - '+.browser.sentry-cdn.com'  # 已生效
   - '+.c-ring.msedge.net'  # 已生效
-  - '+.cdn.citrolabs.ai'  # 已生效
   - '+.cdn.evgnet.com'  # 已生效
   - '+.cdn.fonts.net'  # 已生效
+  - '+.cdn.ldstatic.com'  # 已生效
   - '+.centralus1-2.pushnp.svc.ms'  # 已生效
   - '+.click.plex.tv'  # 已生效
   - '+.config.edge.skype.com'  # 已生效
   - '+.contain-newport-hardware-talks.trycloudflare.com'  # 已生效
-  - '+.d231yrez0cpae9.cloudfront.net'  # 已生效
   - '+.dc.services.visualstudio.com'  # 已生效
   - '+.de1.api.radio-browser.info'  # 已生效
   - '+.displaycatalog.mp.microsoft.com'  # 已生效
@@ -65,7 +64,6 @@ payload:
   - '+.fema-femadata.s3.amazonaws.com'  # 已生效
   - '+.forms-na1.hsforms.com'  # 已生效
   - '+.fp-afd-crisis.azureedge.net'  # 已生效
-  - '+.geolocation.onetrust.com'  # 已生效
   - '+.hao123.yyzq.eu.org'  # 已生效
   - '+.hub.rat.dev'  # 已生效
   - '+.img.subhd.me'  # 已生效
@@ -114,9 +112,11 @@ payload:
   - '+.us-assets.i.posthog.com'  # 已生效
   - '+.us.i.posthog.com'  # 已生效
   - '+.us.posthog.com'  # 已生效
+  - '+.usw1-1.relay.n0.iroh.link'  # 已生效
   - '+.vcsa.telemetry.broadcom.com'  # 已生效
   - '+.vip.freedidi.com'  # 已生效
   - '+.vsblobprodscussu5shard42.blob.core.windows.net'  # 已生效
+  - '+.widget.announcekit.app'  # 已生效
   - '+.www.bestpractices.dev'  # 已生效
   - '+.www.favicon.vip'  # 已生效
   - '+.www.freedidi.com'  # 已生效
@@ -135,12 +135,12 @@ payload:
   - 'ko-fi.com'  # 已生效
   - 'lcstp.com'  # 已生效
   - 'loll.cc'  # 已生效
+  - 'mail-tester.com'  # 已生效
   - 'packagecontrol.io'  # 已生效
   - 'picsum.photos'  # 已生效
   - 'release-argus.io'  # 已生效
   - 'satellitemap.space'  # 已生效
   - 'seatable.com'  # 已生效
-  - 'syncthing.net'  # 已生效
   - 'thedeepestsite.com'  # 已生效
   - 'vpsboy.top'  # 已生效
   - 'xyzyts.com'  # 已生效
