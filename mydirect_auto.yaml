@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-08 22:00:26
+# updated: 2026-12-10 03:55:20
   # ===== 国内服务器 =====
   - '+.account.windinput.com'  # 已生效
   - '+.analysistx.leadscloud.com'  # 已生效
@@ -33,11 +33,11 @@ payload:
   - '+.0p7kx4xkmm7g9yjr.click.mailersend.net'  # 已生效
   - '+.a-ring-fallback.msedge.net'  # 已生效
   - '+.aa015h6buqvih86i1.api.met.no'  # 已生效
-  - '+.addon.dnslytics.uk'  # 已生效
   - '+.analytics.cloudc.one'  # 已生效
   - '+.api.github-store.org'  # 已生效
   - '+.api.nuget.org'  # 已生效
   - '+.api.tmdb.org'  # 已生效
+  - '+.api.ucloud-global.com'  # 已生效
   - '+.assets.plex.tv'  # 已生效
   - '+.auth.bricsys.com'  # 已生效
   - '+.av-build-tel-api-v1.avaloniaui.net'  # 已生效
@@ -46,7 +46,6 @@ payload:
   - '+.browser.sentry-cdn.com'  # 已生效
   - '+.c-ring.msedge.net'  # 已生效
   - '+.cdn.evgnet.com'  # 已生效
-  - '+.cdn.fonts.net'  # 已生效
   - '+.cdn.ldstatic.com'  # 已生效
   - '+.centralus1-2.pushnp.svc.ms'  # 已生效
   - '+.click.plex.tv'  # 已生效
@@ -55,10 +54,9 @@ payload:
   - '+.dc.services.visualstudio.com'  # 已生效
   - '+.de1.api.radio-browser.info'  # 已生效
   - '+.displaycatalog.mp.microsoft.com'  # 已生效
-  - '+.dns.iroh.link'  # 已生效
   - '+.download.calibre-ebook.com'  # 已生效
   - '+.download.qt.io'  # 已生效
-  - '+.engage.wixapps.net'  # 已生效
+  - '+.euc1-1.relay.n0.iroh.link'  # 已生效
   - '+.ev2-ring.msedge.net'  # 已生效
   - '+.eventflow.citrolabs.ai'  # 已生效
   - '+.fema-femadata.s3.amazonaws.com'  # 已生效
@@ -69,8 +67,9 @@ payload:
   - '+.img.subhd.me'  # 已生效
   - '+.index.crates.io'  # 已生效
   - '+.io.tradingeconomics.com'  # 已生效
-  - '+.js.clrt.ai'  # 已生效
+  - '+.ita-free.www.deepl.com'  # 已生效
   - '+.js.sentry-cdn.com'  # 已生效
+  - '+.jy7zpl930n3l5vx6.click.mailersend.net'  # 已生效
   - '+.lfs.cnb.build'  # 已生效
   - '+.ln-ring.msedge.net'  # 已生效
   - '+.login.live.com'  # 已生效
@@ -87,9 +86,9 @@ payload:
   - '+.oneocsp.microsoft.com'  # 已生效
   - '+.outlook.office365.com'  # 已生效
   - '+.overturemaps-us-west-2.s3.us-west-2.amazonaws.com'  # 已生效
+  - '+.p1-play.edge4k.com'  # 已生效
   - '+.pic.javbooks.com'  # 已生效
   - '+.pic.macked.app'  # 已生效
-  - '+.ping.ldstatic.com'  # 已生效
   - '+.productionresultssa0.blob.core.windows.net'  # 已生效
   - '+.productionresultssa16.blob.core.windows.net'  # 已生效
   - '+.productionresultssa17.blob.core.windows.net'  # 已生效
@@ -101,7 +100,6 @@ payload:
   - '+.static.rust-lang.org'  # 已生效
   - '+.static.rutracker.cc'  # 已生效
   - '+.storage.ko-fi.com'  # 已生效
-  - '+.substrate.office.com'  # 已生效
   - '+.t3.mail.adobe.com'  # 已生效
   - '+.telemetry.visualstudio.microsoft.com'  # 已生效
   - '+.tiles.satellitemap.space'  # 已生效
@@ -112,7 +110,7 @@ payload:
   - '+.us-assets.i.posthog.com'  # 已生效
   - '+.us.i.posthog.com'  # 已生效
   - '+.us.posthog.com'  # 已生效
-  - '+.usw1-1.relay.n0.iroh.link'  # 已生效
+  - '+.use1-1.relay.n0.iroh.link'  # 已生效
   - '+.vcsa.telemetry.broadcom.com'  # 已生效
   - '+.vip.freedidi.com'  # 已生效
   - '+.vsblobprodscussu5shard42.blob.core.windows.net'  # 已生效
@@ -125,10 +123,10 @@ payload:
   - '+.www.tampermonkey.net'  # 已生效
   - '+.www.theaudiodb.com'  # 已生效
   - '+.www.xdgame.com'  # 已生效
-  - '+.ye2.c.lencr.org'  # 已生效
   - '+.yr1.c.lencr.org'  # 已生效
   - 'aka.ms'  # 已生效
   - 'anotherdayu.com'  # 已生效
+  - 'dedirock.com'  # 已生效
   - 'freedidi.com'  # 已生效
   - 'grafana.com'  # 已生效
   - 'javbooks.com'  # 已生效
