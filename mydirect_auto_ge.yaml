@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-10 19:20:46
+# updated: 2026-12-13 05:00:31
   # ===== 国内服务器 =====
   - '+.a1-cn.versuni.plus'  # 已生效
   - '+.acc.eo.nextacgn.com'  # 已生效
@@ -13,6 +13,7 @@ payload:
   - '+.captive.apple.com'  # 已生效
   - '+.cos.mfcxing.com'  # 已生效
   - '+.coupon.api.nextacgn.com'  # 已生效
+  - '+.cptopapi.campustop.net'  # 已生效
   - '+.demo.quyouyou.top'  # 已生效
   - '+.f01.32hike.com'  # 已生效
   - '+.fetchip.leadscloud.com'  # 已生效
@@ -25,6 +26,7 @@ payload:
   - '+.oss.mfcxing.com'  # 已生效
   - '+.pclive.xuedianyun.com'  # 已生效
   - '+.resapi.mxtcloud.net'  # 已生效
+  - '+.rwstatic.cheeseword.com'  # 已生效
   - '+.saas.xuedianyun.com'  # 已生效
   - '+.static.campustop.net'  # 已生效
   - '+.textbookstatic.52cebu.com'  # 已生效
@@ -34,7 +36,9 @@ payload:
   - '+.wx.xinboduiyi.com'  # 已生效
   # ===== 海外服务器 =====
   - '+.6b4124cea14c43f6a2cf9703a784c76a.apm.westeurope.azure.elastic-cloud.com'  # 已生效
-  - '+.cdn.growthbook.io'  # 已生效
+  - '+.cdn-v4.amp-endpoint2.com'  # 已生效
+  - '+.cdn.cookielaw.org'  # 已生效
+  - '+.config.edge.skype.com'  # 已生效
   - '+.dict.deepl.com'  # 已生效
   - '+.displaycatalog.mp.microsoft.com'  # 已生效
   - '+.dual-s-ring.msedge.net'  # 已生效
@@ -44,8 +48,8 @@ payload:
   - '+.gtm.deepl.com'  # 已生效
   - '+.ita-free.www.deepl.com'  # 已生效
   - '+.ita.fal.free.deepl.com'  # 已生效
+  - '+.jainz-alternate.app.link'  # 已生效
   - '+.jvxpxl.marriott.com'  # 已生效
-  - '+.lamr-prod-t-tunicast.msedge.net'  # 已生效
   - '+.licensing.mp.microsoft.com'  # 已生效
   - '+.login.live.com'  # 已生效
   - '+.mananltd.wufoo.com'  # 已生效
@@ -53,19 +57,15 @@ payload:
   - '+.ott.deepl.com'  # 已生效
   - '+.outlook.office.com'  # 已生效
   - '+.outlook.office365.com'  # 已生效
-  - '+.read.deskperk.com'  # 已生效
   - '+.resources.digital-cloud.medallia.eu'  # 已生效
-  - '+.roaming.officeapps.live.com'  # 已生效
   - '+.sdk.iad-05.braze.com'  # 已生效
   - '+.sentry.52cebu.com'  # 已生效
   - '+.static.wufoo.com'  # 已生效
-  - '+.static.zdassets.com'  # 已生效
-  - '+.tracking.52cebu.com'  # 已生效
   - '+.w.deepl.com'  # 已生效
+  - '+.wetransfer.zendesk.com'  # 已生效
   - '+.wt-prod-useast1-storm.s3.us-east-1.amazonaws.com'  # 已生效
+  - '+.www.scootersoftware.com'  # 已生效
   - '+.www2.deepl.com'  # 已生效
   - 'braze-images.com'  # 已生效
-  - 'isddentallab.com'  # 已生效
-  - 'istardentallab.com'  # 已生效
   - 'litmus.com'  # 已生效
   - 'outlook.com'  # 已生效
