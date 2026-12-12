@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-12 02:15:27
+# updated: 2026-12-12 20:35:29
   # ===== 国内服务器 =====
   - '+.account.windinput.com'  # 已生效
   - '+.analysistx.leadscloud.com'  # 已生效
@@ -36,6 +36,8 @@ payload:
   - '+.api.github-store.org'  # 已生效
   - '+.api.nuget.org'  # 已生效
   - '+.api.opensubtitles.org'  # 已生效
+  - '+.api.saasexch.com'  # 已生效
+  - '+.api.saasexch.info'  # 已生效
   - '+.api.subdl.com'  # 已生效
   - '+.api.tmdb.org'  # 已生效
   - '+.api.ucloud-global.com'  # 已生效
@@ -67,6 +69,7 @@ payload:
   - '+.ekr.zdassets.com'  # 已生效
   - '+.ev2-ring.msedge.net'  # 已生效
   - '+.eventflow.citrolabs.ai'  # 已生效
+  - '+.fastly.picsum.photos'  # 已生效
   - '+.fema-femadata.s3.amazonaws.com'  # 已生效
   - '+.firefox-settings-attachments.cdn.mozilla.net'  # 已生效
   - '+.forms-na1.hsforms.com'  # 已生效
@@ -105,7 +108,9 @@ payload:
   - '+.productionresultssa2.blob.core.windows.net'  # 已生效
   - '+.rt.deepl-notifications.com'  # 已生效
   - '+.sdk.dv.socure.io'  # 已生效
+  - '+.sdk.iad-07.braze.com'  # 已生效
   - '+.sendy.dedirock.com'  # 已生效
+  - '+.sensors.saasexch.com'  # 已生效
   - '+.silo.cloudeop.com'  # 已生效
   - '+.socialify.git.ci'  # 已生效
   - '+.southcentralus-0.in.applicationinsights.azure.com'  # 已生效
@@ -144,6 +149,7 @@ payload:
   - 'freedidi.com'  # 已生效
   - 'ghostlyinc.com'  # 已生效
   - 'grafana.com'  # 已生效
+  - 'isddentallab.com'  # 已生效
   - 'javbooks.com'  # 已生效
   - 'ko-fi.com'  # 已生效
   - 'komistore.app'  # 已生效
@@ -153,9 +159,11 @@ payload:
   - 'napisy24.pl'  # 已生效
   - 'packagecontrol.io'  # 已生效
   - 'picsum.photos'  # 已生效
+  - 'poqmqwkqld.com'  # 已生效
   - 'release-argus.io'  # 已生效
   - 'satellitemap.space'  # 已生效
   - 'seatable.com'  # 已生效
+  - 'szjhqakmq.com'  # 已生效
   - 'thedeepestsite.com'  # 已生效
   - 'vpsboy.top'  # 已生效
   - 'xyzyts.com'  # 已生效
