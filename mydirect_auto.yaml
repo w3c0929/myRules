@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-12 20:35:29
+# updated: 2026-12-15 01:15:25
   # ===== 国内服务器 =====
   - '+.account.windinput.com'  # 已生效
   - '+.analysistx.leadscloud.com'  # 已生效
@@ -22,6 +22,8 @@ payload:
   - '+.www.ygz.ink'  # 已生效
   - '+.z.zosen.link'  # 已生效
   - '+.ztools.zosen.link'  # 已生效
+  - '66opc.com'  # 已生效
+  - 'ai6666.com'  # 已生效
   - 'aihot.news'  # 已生效
   - 'cloudplayplus.com'  # 已生效
   - 'fangyuanxiaozhan.com'  # 已生效
@@ -57,13 +59,11 @@ payload:
   - '+.cdn.mcauto-images-production.sendgrid.net'  # 已生效
   - '+.cdn.ohmyposh.dev'  # 已生效
   - '+.centralus1-2.pushnp.svc.ms'  # 已生效
-  - '+.click.plex.tv'  # 已生效
   - '+.contain-newport-hardware-talks.trycloudflare.com'  # 已生效
   - '+.dc.services.visualstudio.com'  # 已生效
   - '+.de1.api.radio-browser.info'  # 已生效
   - '+.dint.sumsub.com'  # 已生效
   - '+.displaycatalog.mp.microsoft.com'  # 已生效
-  - '+.dns.iroh.link'  # 已生效
   - '+.download.calibre-ebook.com'  # 已生效
   - '+.download.qt.io'  # 已生效
   - '+.ekr.zdassets.com'  # 已生效
@@ -79,6 +79,7 @@ payload:
   - '+.hao123.yyzq.eu.org'  # 已生效
   - '+.hub.rat.dev'  # 已生效
   - '+.img.subhd.me'  # 已生效
+  - '+.img07.en25.com'  # 已生效
   - '+.inbox.deepl-notifications.com'  # 已生效
   - '+.index.crates.io'  # 已生效
   - '+.io.tradingeconomics.com'  # 已生效
@@ -96,7 +97,6 @@ payload:
   - '+.mobile.pipe.aria.microsoft.com'  # 已生效
   - '+.musicbrainz.emby.tv'  # 已生效
   - '+.my.microsoftpersonalcontent.com'  # 已生效
-  - '+.oneocsp.microsoft.com'  # 已生效
   - '+.outlook.office365.com'  # 已生效
   - '+.overturemaps-us-west-2.s3.us-west-2.amazonaws.com'  # 已生效
   - '+.p1-play.edge4k.com'  # 已生效
@@ -163,6 +163,7 @@ payload:
   - 'release-argus.io'  # 已生效
   - 'satellitemap.space'  # 已生效
   - 'seatable.com'  # 已生效
+  - 'sumsub.com'  # 已生效
   - 'szjhqakmq.com'  # 已生效
   - 'thedeepestsite.com'  # 已生效
   - 'vpsboy.top'  # 已生效
