@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-14 04:40:43
+# updated: 2026-12-15 05:00:36
   # ===== 国内服务器 =====
   - '+.a1-cn.versuni.plus'  # 已生效
   - '+.acc.eo.nextacgn.com'  # 已生效
@@ -38,8 +38,8 @@ payload:
   - '+.6b4124cea14c43f6a2cf9703a784c76a.apm.westeurope.azure.elastic-cloud.com'  # 已生效
   - '+.bx-ring.msedge.net'  # 已生效
   - '+.cdn-v4.amp-endpoint2.com'  # 已生效
-  - '+.cdn.cookielaw.org'  # 已生效
   - '+.cdn.ohmyposh.dev'  # 已生效
+  - '+.checkappexec.microsoft.com'  # 已生效
   - '+.dict.deepl.com'  # 已生效
   - '+.displaycatalog.mp.microsoft.com'  # 已生效
   - '+.dual-s-ring.msedge.net'  # 已生效
@@ -52,7 +52,6 @@ payload:
   - '+.images.ctfassets.net'  # 已生效
   - '+.ita-free.www.deepl.com'  # 已生效
   - '+.ita.fal.free.deepl.com'  # 已生效
-  - '+.jainz-alternate.app.link'  # 已生效
   - '+.jvxpxl.marriott.com'  # 已生效
   - '+.licensing.mp.microsoft.com'  # 已生效
   - '+.login.live.com'  # 已生效
@@ -71,7 +70,6 @@ payload:
   - '+.substrate.office.com'  # 已生效
   - '+.usw2vas.jooaniot.com'  # 已生效
   - '+.w.deepl.com'  # 已生效
-  - '+.wetransfer.zendesk.com'  # 已生效
   - '+.wt-prod-useast1-storm.s3.us-east-1.amazonaws.com'  # 已生效
   - '+.www.scootersoftware.com'  # 已生效
   - '+.www2.deepl.com'  # 已生效
