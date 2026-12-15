@@ -1,12 +1,11 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-15 05:00:36
+# updated: 2026-12-16 04:45:33
   # ===== 国内服务器 =====
   - '+.a1-cn.versuni.plus'  # 已生效
   - '+.acc.eo.nextacgn.com'  # 已生效
   - '+.admin.yuanqcx.com'  # 已生效
-  - '+.analysis-jstx.leadscloud.com'  # 已生效
   - '+.api.aixxj.com'  # 已生效
   - '+.api.class.acagrid.com'  # 已生效
   - '+.api.mfcxing.com'  # 已生效
@@ -40,6 +39,8 @@ payload:
   - '+.cdn-v4.amp-endpoint2.com'  # 已生效
   - '+.cdn.ohmyposh.dev'  # 已生效
   - '+.checkappexec.microsoft.com'  # 已生效
+  - '+.d26293160n38c.cloudfront.net'  # 已生效
+  - '+.dcpd82sn86s25.cloudfront.net'  # 已生效
   - '+.dict.deepl.com'  # 已生效
   - '+.displaycatalog.mp.microsoft.com'  # 已生效
   - '+.dual-s-ring.msedge.net'  # 已生效
@@ -49,7 +50,6 @@ payload:
   - '+.feature-flagging.deepl.com'  # 已生效
   - '+.functional.events.data.microsoft.com'  # 已生效
   - '+.gtm.deepl.com'  # 已生效
-  - '+.images.ctfassets.net'  # 已生效
   - '+.ita-free.www.deepl.com'  # 已生效
   - '+.ita.fal.free.deepl.com'  # 已生效
   - '+.jvxpxl.marriott.com'  # 已生效
@@ -58,22 +58,19 @@ payload:
   - '+.mananltd.wufoo.com'  # 已生效
   - '+.matomo.52cebu.com'  # 已生效
   - '+.mobile.events.data.microsoft.com'  # 已生效
-  - '+.nav-edge.smartscreen.microsoft.com'  # 已生效
+  - '+.mr-prod-t.msedge.net'  # 已生效
   - '+.oneocsp.microsoft.com'  # 已生效
   - '+.ott.deepl.com'  # 已生效
   - '+.outlook.office.com'  # 已生效
   - '+.resources.digital-cloud.medallia.eu'  # 已生效
   - '+.sdk.iad-05.braze.com'  # 已生效
-  - '+.sentry.52cebu.com'  # 已生效
   - '+.static.wufoo.com'  # 已生效
   - '+.storage.live.com'  # 已生效
   - '+.substrate.office.com'  # 已生效
-  - '+.usw2vas.jooaniot.com'  # 已生效
   - '+.w.deepl.com'  # 已生效
   - '+.wt-prod-useast1-storm.s3.us-east-1.amazonaws.com'  # 已生效
   - '+.www.scootersoftware.com'  # 已生效
   - '+.www2.deepl.com'  # 已生效
   - 'braze-images.com'  # 已生效
-  - 'digitalkeypairing.org'  # 已生效
   - 'litmus.com'  # 已生效
   - 'outlook.com'  # 已生效
