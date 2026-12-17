@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-17 03:15:38
+# updated: 2026-12-18 05:00:50
   # ===== 国内服务器 =====
   - '+.a1-cn.versuni.plus'  # 已生效
   - '+.acc.eo.nextacgn.com'  # 已生效
@@ -10,13 +10,17 @@ payload:
   - '+.api.class.acagrid.com'  # 已生效
   - '+.api.mfcxing.com'  # 已生效
   - '+.app.32hike.com'  # 已生效
+  - '+.assets-mercury.mzstatic.com'  # 已生效
   - '+.captive.apple.com'  # 已生效
   - '+.cos.mfcxing.com'  # 已生效
   - '+.coupon.api.nextacgn.com'  # 已生效
   - '+.demo.quyouyou.top'  # 已生效
+  - '+.device-config.pcms.apple.com'  # 已生效
   - '+.f01.32hike.com'  # 已生效
   - '+.fetchip.leadscloud.com'  # 已生效
   - '+.g.app.universalbeijingresort.com'  # 已生效
+  - '+.global.kuaikuenglish.com'  # 已生效
+  - '+.hkend01tx.leadscloud.com'  # 已生效
   - '+.img.32hike.com'  # 已生效
   - '+.log.xuedianyun.com'  # 已生效
   - '+.mcuva.xuedianyun.com'  # 已生效
@@ -28,26 +32,48 @@ payload:
   - '+.rwstatic.cheeseword.com'  # 已生效
   - '+.saas.xuedianyun.com'  # 已生效
   - '+.static.campustop.net'  # 已生效
+  - '+.stocks-data-service.apple.com'  # 已生效
   - '+.textbookstatic.52cebu.com'  # 已生效
   - '+.tms-go.czl.net'  # 已生效
   - '+.utf8.xinboduiyi.com'  # 已生效
+  - '+.wallet.cdn-apple.com'  # 已生效
   - '+.www.dhl.com'  # 已生效
   - '+.wx.xinboduiyi.com'  # 已生效
+  - '+.zh.campustop.net'  # 已生效
   # ===== 海外服务器 =====
+  - '+.1qojio.cdn-settings.appsflyersdk.com'  # 已生效
   - '+.6b4124cea14c43f6a2cf9703a784c76a.apm.westeurope.azure.elastic-cloud.com'  # 已生效
+  - '+.aefd.nelreports.net'  # 已生效
+  - '+.amap.onelink.me'  # 已生效
   - '+.analytics.appdome.com'  # 已生效
+  - '+.api.ip.sb'  # 已生效
+  - '+.api.smoot.apple.com'  # 已生效
+  - '+.apple-relay.fastly-edge.com'  # 已生效
+  - '+.apps.rokt-api.com'  # 已生效
+  - '+.arc-ring.msedge.net'  # 已生效
+  - '+.arc.msn.com'  # 已生效
   - '+.bx-ring.msedge.net'  # 已生效
+  - '+.cdn.clarip.com'  # 已生效
+  - '+.cdn.cookielaw.org'  # 已生效
   - '+.cdn.ohmyposh.dev'  # 已生效
   - '+.checkappexec.microsoft.com'  # 已生效
+  - '+.clearance.deepl.com'  # 已生效
+  - '+.collections.mp.microsoft.com'  # 已生效
   - '+.d26293160n38c.cloudfront.net'  # 已生效
   - '+.dcpd82sn86s25.cloudfront.net'  # 已生效
   - '+.dict.deepl.com'  # 已生效
   - '+.displaycatalog.mp.microsoft.com'  # 已生效
   - '+.dual-s-ring.msedge.net'  # 已生效
+  - '+.edge.microsoft.com'  # 已生效
+  - '+.engage.cloudflareclient.com'  # 已生效
   - '+.errortracking.deepl.com'  # 已生效
   - '+.ev2-ring.msedge.net'  # 已生效
   - '+.feature-flagging.deepl.com'  # 已生效
-  - '+.functional.events.data.microsoft.com'  # 已生效
+  - '+.fp.msedge.net'  # 已生效
+  - '+.global-camscanner.onelink.me'  # 已生效
+  - '+.graph.microsoft.com'  # 已生效
+  - '+.gsp-ssl.ls.apple.com'  # 已生效
+  - '+.gspe79-ssl.ls.apple.com'  # 已生效
   - '+.gtm.deepl.com'  # 已生效
   - '+.ita-free.www.deepl.com'  # 已生效
   - '+.ita.fal.free.deepl.com'  # 已生效
@@ -55,23 +81,43 @@ payload:
   - '+.jvxpxl.marriott.com'  # 已生效
   - '+.licensing.mp.microsoft.com'  # 已生效
   - '+.links.h6.hilton.com'  # 已生效
+  - '+.login-wall.deepl.com'  # 已生效
   - '+.login.live.com'  # 已生效
+  - '+.login.microsoftonline.com'  # 已生效
+  - '+.media.licdn.com'  # 已生效
   - '+.mobile.events.data.microsoft.com'  # 已生效
   - '+.mr-prod-t.msedge.net'  # 已生效
-  - '+.oneocsp.microsoft.com'  # 已生效
+  - '+.network-stg.bazaarvoice.com'  # 已生效
+  - '+.ohttp-relay-safebrowsing-chrome.google.fastly-edge.com'  # 已生效
   - '+.ott.deepl.com'  # 已生效
   - '+.outlook.live.com'  # 已生效
   - '+.outlook.office.com'  # 已生效
+  - '+.outlook.office365.com'  # 已生效
+  - '+.p-ring.msedge.net'  # 已生效
+  - '+.pollen-batch-41236914.figma.site'  # 已生效
+  - '+.res.cloudinary.com'  # 已生效
   - '+.roaming.officeapps.live.com'  # 已生效
   - '+.sdk.iad-05.braze.com'  # 已生效
   - '+.sse-ws-p189.apple.com'  # 已生效
+  - '+.static.licdn.com'  # 已生效
   - '+.static.wufoo.com'  # 已生效
+  - '+.static.zdassets.com'  # 已生效
   - '+.storage.live.com'  # 已生效
   - '+.substrate.office.com'  # 已生效
+  - '+.t-ring.msedge.net'  # 已生效
+  - '+.w.7rs.net'  # 已生效
   - '+.w.deepl.com'  # 已生效
+  - '+.wetransfer.zendesk.com'  # 已生效
   - '+.wt-prod-useast1-storm.s3.us-east-1.amazonaws.com'  # 已生效
+  - '+.www.deepl.com'  # 已生效
+  - '+.www.microsoft.com'  # 已生效
   - '+.www.scootersoftware.com'  # 已生效
+  - '+.www.ups.com'  # 已生效
   - '+.www2.deepl.com'  # 已生效
+  - '+.zero-trust-client.cloudflareclient.com'  # 已生效
+  - 'athenadentalartsstudio.com'  # 已生效
   - 'braze-images.com'  # 已生效
+  - 'cchaha.ai'  # 已生效
   - 'litmus.com'  # 已生效
   - 'outlook.com'  # 已生效
+  - 'zoom.us'  # 已生效
