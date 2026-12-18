@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-15 01:15:25
+# updated: 2026-12-18 06:55:49
   # ===== 国内服务器 =====
   - '+.account.windinput.com'  # 已生效
   - '+.analysistx.leadscloud.com'  # 已生效
@@ -150,6 +150,7 @@ payload:
   - 'ghostlyinc.com'  # 已生效
   - 'grafana.com'  # 已生效
   - 'isddentallab.com'  # 已生效
+  - 'iuqwkjawkdq.com'  # 已生效
   - 'javbooks.com'  # 已生效
   - 'ko-fi.com'  # 已生效
   - 'komistore.app'  # 已生效
