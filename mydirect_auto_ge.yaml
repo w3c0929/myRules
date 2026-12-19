@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-19 05:06:04
+# updated: 2026-12-20 05:01:25
   # ===== 国内服务器 =====
   - '+.a1-cn.versuni.plus'  # 已生效
   - '+.acc.eo.nextacgn.com'  # 已生效
@@ -25,9 +25,11 @@ payload:
   - '+.log.xuedianyun.com'  # 已生效
   - '+.mcuva.xuedianyun.com'  # 已生效
   - '+.mcuva2.xuedianyun.com'  # 已生效
+  - '+.member-prd.yslbeautycn.com'  # 已生效
   - '+.mscrm-eventstracking.universalbeijingresort.com'  # 已生效
   - '+.oss.mfcxing.com'  # 已生效
   - '+.pclive.xuedianyun.com'  # 已生效
+  - '+.qqeapi.campustop.net'  # 已生效
   - '+.resapi.mxtcloud.net'  # 已生效
   - '+.rwstatic.cheeseword.com'  # 已生效
   - '+.saas.xuedianyun.com'  # 已生效
@@ -48,7 +50,6 @@ payload:
   - '+.analytics.appdome.com'  # 已生效
   - '+.api.frankfurter.app'  # 已生效
   - '+.api.ip.sb'  # 已生效
-  - '+.api.smoot.apple.com'  # 已生效
   - '+.apple-relay.fastly-edge.com'  # 已生效
   - '+.apps.rokt-api.com'  # 已生效
   - '+.arc-ring.msedge.net'  # 已生效
@@ -67,7 +68,9 @@ payload:
   - '+.dict.deepl.com'  # 已生效
   - '+.displaycatalog.mp.microsoft.com'  # 已生效
   - '+.dual-s-ring.msedge.net'  # 已生效
+  - '+.ec.pcms.apple.com'  # 已生效
   - '+.edge.microsoft.com'  # 已生效
+  - '+.ekr.zdassets.com'  # 已生效
   - '+.engage.cloudflareclient.com'  # 已生效
   - '+.errortracking.deepl.com'  # 已生效
   - '+.ev2-ring.msedge.net'  # 已生效
@@ -82,6 +85,7 @@ payload:
   - '+.images.ctfassets.net'  # 已生效
   - '+.ita-free.www.deepl.com'  # 已生效
   - '+.ita.fal.free.deepl.com'  # 已生效
+  - '+.jainz-alternate.app.link'  # 已生效
   - '+.jainz.app.link'  # 已生效
   - '+.jvxpxl.marriott.com'  # 已生效
   - '+.licensing.mp.microsoft.com'  # 已生效
@@ -90,6 +94,7 @@ payload:
   - '+.login-wall.deepl.com'  # 已生效
   - '+.login.live.com'  # 已生效
   - '+.login.microsoftonline.com'  # 已生效
+  - '+.m365cdn.nel.measure.office.net'  # 已生效
   - '+.media.licdn.com'  # 已生效
   - '+.mobile.events.data.microsoft.com'  # 已生效
   - '+.mr-prod-t.msedge.net'  # 已生效
