@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-18 06:55:49
+# updated: 2026-12-19 16:41:00
   # ===== 国内服务器 =====
   - '+.account.windinput.com'  # 已生效
   - '+.analysistx.leadscloud.com'  # 已生效
@@ -33,6 +33,7 @@ payload:
   # ===== 海外服务器 =====
   - '+.0353655954175547.hostedstatus.com'  # 已生效
   - '+.0p7kx4xkmm7g9yjr.click.mailersend.net'  # 已生效
+  - '+.4.ipcheck.ing'  # 已生效
   - '+.aa015h6buqvih86i1.api.met.no'  # 已生效
   - '+.analytics.cloudc.one'  # 已生效
   - '+.api.github-store.org'  # 已生效
@@ -64,6 +65,7 @@ payload:
   - '+.de1.api.radio-browser.info'  # 已生效
   - '+.dint.sumsub.com'  # 已生效
   - '+.displaycatalog.mp.microsoft.com'  # 已生效
+  - '+.docs.n8n.io'  # 已生效
   - '+.download.calibre-ebook.com'  # 已生效
   - '+.download.qt.io'  # 已生效
   - '+.ekr.zdassets.com'  # 已生效
@@ -72,9 +74,11 @@ payload:
   - '+.fastly.picsum.photos'  # 已生效
   - '+.fema-femadata.s3.amazonaws.com'  # 已生效
   - '+.firefox-settings-attachments.cdn.mozilla.net'  # 已生效
+  - '+.fonts.gitbook.com'  # 已生效
   - '+.forms-na1.hsforms.com'  # 已生效
   - '+.forms.hsforms.com'  # 已生效
   - '+.fp-afd-crisis.azureedge.net'  # 已生效
+  - '+.g-api.kwai.com'  # 已生效
   - '+.graph.microsoft.com'  # 已生效
   - '+.hao123.yyzq.eu.org'  # 已生效
   - '+.hub.rat.dev'  # 已生效
@@ -97,6 +101,7 @@ payload:
   - '+.mobile.pipe.aria.microsoft.com'  # 已生效
   - '+.musicbrainz.emby.tv'  # 已生效
   - '+.my.microsoftpersonalcontent.com'  # 已生效
+  - '+.n8niostorageaccount.blob.core.windows.net'  # 已生效
   - '+.outlook.office365.com'  # 已生效
   - '+.overturemaps-us-west-2.s3.us-west-2.amazonaws.com'  # 已生效
   - '+.p1-play.edge4k.com'  # 已生效
@@ -115,10 +120,12 @@ payload:
   - '+.socialify.git.ci'  # 已生效
   - '+.southcentralus-0.in.applicationinsights.azure.com'  # 已生效
   - '+.stat.nodeseek.org'  # 已生效
+  - '+.static-2v.gitbook.com'  # 已生效
   - '+.static.licdn.com'  # 已生效
   - '+.static.rust-lang.org'  # 已生效
   - '+.static.rutracker.cc'  # 已生效
   - '+.static.sumsub.com'  # 已生效
+  - '+.storage.ghost.io'  # 已生效
   - '+.storage.ko-fi.com'  # 已生效
   - '+.t.announcekit.app'  # 已生效
   - '+.t3.mail.adobe.com'  # 已生效
@@ -138,6 +145,7 @@ payload:
   - '+.www.bestpractices.dev'  # 已生效
   - '+.www.favicon.vip'  # 已生效
   - '+.www.freedidi.com'  # 已生效
+  - '+.www.gamer520.com'  # 已生效
   - '+.www.hecaitou.com'  # 已生效
   - '+.www.mb3admin.com'  # 已生效
   - '+.www.tampermonkey.net'  # 已生效
@@ -159,11 +167,13 @@ payload:
   - 'mail-tester.com'  # 已生效
   - 'napisy24.pl'  # 已生效
   - 'packagecontrol.io'  # 已生效
+  - 'peskgames.com'  # 已生效
   - 'picsum.photos'  # 已生效
   - 'poqmqwkqld.com'  # 已生效
   - 'release-argus.io'  # 已生效
   - 'satellitemap.space'  # 已生效
   - 'seatable.com'  # 已生效
+  - 'shop.app'  # 已生效
   - 'sumsub.com'  # 已生效
   - 'szjhqakmq.com'  # 已生效
   - 'thedeepestsite.com'  # 已生效
