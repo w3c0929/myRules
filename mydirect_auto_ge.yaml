@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-20 05:01:25
+# updated: 2026-12-22 04:15:55
   # ===== 国内服务器 =====
   - '+.a1-cn.versuni.plus'  # 已生效
   - '+.acc.eo.nextacgn.com'  # 已生效
@@ -14,6 +14,7 @@ payload:
   - '+.captive.apple.com'  # 已生效
   - '+.cos.mfcxing.com'  # 已生效
   - '+.coupon.api.nextacgn.com'  # 已生效
+  - '+.cptopapi.campustop.net'  # 已生效
   - '+.demo.quyouyou.top'  # 已生效
   - '+.device-config.pcms.apple.com'  # 已生效
   - '+.f01.32hike.com'  # 已生效
@@ -68,7 +69,6 @@ payload:
   - '+.dict.deepl.com'  # 已生效
   - '+.displaycatalog.mp.microsoft.com'  # 已生效
   - '+.dual-s-ring.msedge.net'  # 已生效
-  - '+.ec.pcms.apple.com'  # 已生效
   - '+.edge.microsoft.com'  # 已生效
   - '+.ekr.zdassets.com'  # 已生效
   - '+.engage.cloudflareclient.com'  # 已生效
@@ -78,6 +78,7 @@ payload:
   - '+.fp.msedge.net'  # 已生效
   - '+.fs.microsoft.com'  # 已生效
   - '+.global-camscanner.onelink.me'  # 已生效
+  - '+.go.microsoft.com'  # 已生效
   - '+.graph.microsoft.com'  # 已生效
   - '+.gsp-ssl.ls.apple.com'  # 已生效
   - '+.gspe79-ssl.ls.apple.com'  # 已生效
@@ -94,7 +95,7 @@ payload:
   - '+.login-wall.deepl.com'  # 已生效
   - '+.login.live.com'  # 已生效
   - '+.login.microsoftonline.com'  # 已生效
-  - '+.m365cdn.nel.measure.office.net'  # 已生效
+  - '+.matomo.52cebu.com'  # 已生效
   - '+.media.licdn.com'  # 已生效
   - '+.mobile.events.data.microsoft.com'  # 已生效
   - '+.mr-prod-t.msedge.net'  # 已生效
@@ -107,10 +108,12 @@ payload:
   - '+.p-ring.msedge.net'  # 已生效
   - '+.ph.limblimb.com'  # 已生效
   - '+.pollen-batch-41236914.figma.site'  # 已生效
-  - '+.res.cloudinary.com'  # 已生效
+  - '+.resources.digital-cloud.medallia.eu'  # 已生效
   - '+.roaming.officeapps.live.com'  # 已生效
+  - '+.s.w.org'  # 已生效
   - '+.sas.pcms.apple.com'  # 已生效
   - '+.sdk.iad-05.braze.com'  # 已生效
+  - '+.snap.licdn.com'  # 已生效
   - '+.sse-ws-p189.apple.com'  # 已生效
   - '+.static.licdn.com'  # 已生效
   - '+.static.wufoo.com'  # 已生效
@@ -118,6 +121,7 @@ payload:
   - '+.storage.live.com'  # 已生效
   - '+.substrate.office.com'  # 已生效
   - '+.t-ring.msedge.net'  # 已生效
+  - '+.tracking.52cebu.com'  # 已生效
   - '+.w.7rs.net'  # 已生效
   - '+.w.deepl.com'  # 已生效
   - '+.wetransfer.zendesk.com'  # 已生效
@@ -125,7 +129,6 @@ payload:
   - '+.www.deepl.com'  # 已生效
   - '+.www.microsoft.com'  # 已生效
   - '+.www.scootersoftware.com'  # 已生效
-  - '+.www.ups.com'  # 已生效
   - '+.www2.deepl.com'  # 已生效
   - '+.zero-trust-client.cloudflareclient.com'  # 已生效
   - 'athenadentalartsstudio.com'  # 已生效
@@ -133,5 +136,6 @@ payload:
   - 'cchaha.ai'  # 已生效
   - 'cdn-cookieyes.com'  # 已生效
   - 'litmus.com'  # 已生效
+  - 'mail-tester.com'  # 已生效
   - 'outlook.com'  # 已生效
   - 'zoom.us'  # 已生效
