@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-22 04:15:55
+# updated: 2026-12-23 02:55:24
   # ===== 国内服务器 =====
   - '+.a1-cn.versuni.plus'  # 已生效
   - '+.acc.eo.nextacgn.com'  # 已生效
@@ -58,12 +58,12 @@ payload:
   - '+.bx-ring.msedge.net'  # 已生效
   - '+.cdn.clarip.com'  # 已生效
   - '+.cdn.cookielaw.org'  # 已生效
-  - '+.cdn.ohmyposh.dev'  # 已生效
   - '+.cf.xiu2.xyz'  # 已生效
   - '+.checkappexec.microsoft.com'  # 已生效
   - '+.clearance.deepl.com'  # 已生效
   - '+.collections.mp.microsoft.com'  # 已生效
   - '+.config.edge.skype.com'  # 已生效
+  - '+.cpr.schemaplus.io'  # 已生效
   - '+.d26293160n38c.cloudfront.net'  # 已生效
   - '+.dcpd82sn86s25.cloudfront.net'  # 已生效
   - '+.dict.deepl.com'  # 已生效
@@ -90,8 +90,6 @@ payload:
   - '+.jainz.app.link'  # 已生效
   - '+.jvxpxl.marriott.com'  # 已生效
   - '+.licensing.mp.microsoft.com'  # 已生效
-  - '+.links.h5.hilton.com'  # 已生效
-  - '+.links.h6.hilton.com'  # 已生效
   - '+.login-wall.deepl.com'  # 已生效
   - '+.login.live.com'  # 已生效
   - '+.login.microsoftonline.com'  # 已生效
@@ -101,6 +99,7 @@ payload:
   - '+.mr-prod-t.msedge.net'  # 已生效
   - '+.network-stg.bazaarvoice.com'  # 已生效
   - '+.ohttp-relay-safebrowsing-chrome.google.fastly-edge.com'  # 已生效
+  - '+.otlp-http-production.shopifysvc.com'  # 已生效
   - '+.ott.deepl.com'  # 已生效
   - '+.outlook.live.com'  # 已生效
   - '+.outlook.office.com'  # 已生效
@@ -113,7 +112,6 @@ payload:
   - '+.s.w.org'  # 已生效
   - '+.sas.pcms.apple.com'  # 已生效
   - '+.sdk.iad-05.braze.com'  # 已生效
-  - '+.snap.licdn.com'  # 已生效
   - '+.sse-ws-p189.apple.com'  # 已生效
   - '+.static.licdn.com'  # 已生效
   - '+.static.wufoo.com'  # 已生效
@@ -122,6 +120,7 @@ payload:
   - '+.substrate.office.com'  # 已生效
   - '+.t-ring.msedge.net'  # 已生效
   - '+.tracking.52cebu.com'  # 已生效
+  - '+.use1vas.jooaniot.com'  # 已生效
   - '+.w.7rs.net'  # 已生效
   - '+.w.deepl.com'  # 已生效
   - '+.wetransfer.zendesk.com'  # 已生效
@@ -134,8 +133,6 @@ payload:
   - 'athenadentalartsstudio.com'  # 已生效
   - 'braze-images.com'  # 已生效
   - 'cchaha.ai'  # 已生效
-  - 'cdn-cookieyes.com'  # 已生效
   - 'litmus.com'  # 已生效
-  - 'mail-tester.com'  # 已生效
   - 'outlook.com'  # 已生效
   - 'zoom.us'  # 已生效
