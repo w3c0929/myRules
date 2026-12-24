@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-24 04:15:25
+# updated: 2026-12-25 00:50:10
   # ===== 国内服务器 =====
   - '+.a1-cn.versuni.plus'  # 已生效
   - '+.acc.eo.nextacgn.com'  # 已生效
@@ -46,6 +46,7 @@ payload:
   # ===== 海外服务器 =====
   - '+.1qojio.cdn-settings.appsflyersdk.com'  # 已生效
   - '+.6b4124cea14c43f6a2cf9703a784c76a.apm.westeurope.azure.elastic-cloud.com'  # 已生效
+  - '+.ai.52cebu.com'  # 已生效
   - '+.amap.onelink.me'  # 已生效
   - '+.analytics.appdome.com'  # 已生效
   - '+.api.frankfurter.app'  # 已生效
@@ -73,7 +74,6 @@ payload:
   - '+.ev2-ring.msedge.net'  # 已生效
   - '+.feature-flagging.deepl.com'  # 已生效
   - '+.fp.msedge.net'  # 已生效
-  - '+.fs.microsoft.com'  # 已生效
   - '+.global-camscanner.onelink.me'  # 已生效
   - '+.graph.microsoft.com'  # 已生效
   - '+.gsp-ssl.ls.apple.com'  # 已生效
@@ -106,6 +106,7 @@ payload:
   - '+.roaming.officeapps.live.com'  # 已生效
   - '+.s.w.org'  # 已生效
   - '+.sdk.iad-05.braze.com'  # 已生效
+  - '+.sentry.52cebu.com'  # 已生效
   - '+.sse-ws-p189.apple.com'  # 已生效
   - '+.static.licdn.com'  # 已生效
   - '+.static.wufoo.com'  # 已生效
@@ -125,6 +126,7 @@ payload:
   - '+.www.scootersoftware.com'  # 已生效
   - '+.www2.deepl.com'  # 已生效
   - '+.zero-trust-client.cloudflareclient.com'  # 已生效
+  - '+.znkfy9-skadsdk.appsflyersdk.com'  # 已生效
   - 'alpinedentalshop.com'  # 已生效
   - 'athenadentalartsstudio.com'  # 已生效
   - 'braze-images.com'  # 已生效
