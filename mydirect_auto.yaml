@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-24 14:32:00
+# updated: 2026-12-26 00:55:27
   # ===== 国内服务器 =====
   - '+.account.windinput.com'  # 已生效
   - '+.analysistx.leadscloud.com'  # 已生效
@@ -69,6 +69,7 @@ payload:
   - '+.de1.api.radio-browser.info'  # 已生效
   - '+.dint.sumsub.com'  # 已生效
   - '+.displaycatalog.mp.microsoft.com'  # 已生效
+  - '+.dlcdnrog.asus.com'  # 已生效
   - '+.docs.n8n.io'  # 已生效
   - '+.download.calibre-ebook.com'  # 已生效
   - '+.download.qt.io'  # 已生效
@@ -106,6 +107,7 @@ payload:
   - '+.musicbrainz.emby.tv'  # 已生效
   - '+.my.microsoftpersonalcontent.com'  # 已生效
   - '+.n8niostorageaccount.blob.core.windows.net'  # 已生效
+  - '+.oneocsp.microsoft.com'  # 已生效
   - '+.outlook.office365.com'  # 已生效
   - '+.overturemaps-us-west-2.s3.us-west-2.amazonaws.com'  # 已生效
   - '+.p1-play.edge4k.com'  # 已生效
