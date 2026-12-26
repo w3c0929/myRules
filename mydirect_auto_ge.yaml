@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-26 04:55:25
+# updated: 2026-12-26 18:36:13
   # ===== 国内服务器 =====
   - '+.a1-cn.versuni.plus'  # 已生效
   - '+.acc.eo.nextacgn.com'  # 已生效
@@ -20,7 +20,6 @@ payload:
   - '+.f01.32hike.com'  # 已生效
   - '+.fetchip.leadscloud.com'  # 已生效
   - '+.g.app.universalbeijingresort.com'  # 已生效
-  - '+.global.kuaikuenglish.com'  # 已生效
   - '+.hkend01tx.leadscloud.com'  # 已生效
   - '+.img.32hike.com'  # 已生效
   - '+.log.xuedianyun.com'  # 已生效
@@ -83,7 +82,6 @@ payload:
   - '+.images.ctfassets.net'  # 已生效
   - '+.ita-free.www.deepl.com'  # 已生效
   - '+.ita.fal.free.deepl.com'  # 已生效
-  - '+.jainz.app.link'  # 已生效
   - '+.jvxpxl.marriott.com'  # 已生效
   - '+.licensing.mp.microsoft.com'  # 已生效
   - '+.login-wall.deepl.com'  # 已生效
@@ -95,7 +93,6 @@ payload:
   - '+.mr-prod-t.msedge.net'  # 已生效
   - '+.network-stg.bazaarvoice.com'  # 已生效
   - '+.ohttp-relay-safebrowsing-chrome.google.fastly-edge.com'  # 已生效
-  - '+.otlp-http-production.shopifysvc.com'  # 已生效
   - '+.ott.deepl.com'  # 已生效
   - '+.outlook.live.com'  # 已生效
   - '+.outlook.office.com'  # 已生效
@@ -108,13 +105,11 @@ payload:
   - '+.sdk.iad-05.braze.com'  # 已生效
   - '+.sentry.52cebu.com'  # 已生效
   - '+.static.licdn.com'  # 已生效
-  - '+.static.wufoo.com'  # 已生效
   - '+.static.zdassets.com'  # 已生效
   - '+.storage.live.com'  # 已生效
   - '+.substrate.office.com'  # 已生效
   - '+.t-ring.msedge.net'  # 已生效
   - '+.tracking.52cebu.com'  # 已生效
-  - '+.use1vas.jooaniot.com'  # 已生效
   - '+.w.7rs.net'  # 已生效
   - '+.w.deepl.com'  # 已生效
   - '+.wetransfer.zendesk.com'  # 已生效
