@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-26 00:55:27
+# updated: 2026-12-26 18:00:00
   # ===== 国内服务器 =====
   - '+.account.windinput.com'  # 已生效
   - '+.analysistx.leadscloud.com'  # 已生效
@@ -80,7 +80,6 @@ payload:
   - '+.fema-femadata.s3.amazonaws.com'  # 已生效
   - '+.firefox-settings-attachments.cdn.mozilla.net'  # 已生效
   - '+.fonts.gitbook.com'  # 已生效
-  - '+.food-slide-thread-legislative.trycloudflare.com'  # 已生效
   - '+.forms-na1.hsforms.com'  # 已生效
   - '+.forms.hsforms.com'  # 已生效
   - '+.fp-afd-crisis.azureedge.net'  # 已生效
@@ -175,6 +174,7 @@ payload:
   - 'loll.cc'  # 已生效
   - 'mail-tester.com'  # 已生效
   - 'napisy24.pl'  # 已生效
+  - 'obsproject.com'  # 已生效
   - 'packagecontrol.io'  # 已生效
   - 'peskgames.com'  # 已生效
   - 'picsum.photos'  # 已生效
