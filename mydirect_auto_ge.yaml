@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-26 18:36:13
+# updated: 2026-12-28 14:57:06
   # ===== 国内服务器 =====
   - '+.a1-cn.versuni.plus'  # 已生效
   - '+.acc.eo.nextacgn.com'  # 已生效
@@ -51,7 +51,6 @@ payload:
   - '+.api.frankfurter.app'  # 已生效
   - '+.api.ip.sb'  # 已生效
   - '+.apple-relay.fastly-edge.com'  # 已生效
-  - '+.apps.rokt-api.com'  # 已生效
   - '+.arc-ring.msedge.net'  # 已生效
   - '+.arc.msn.com'  # 已生效
   - '+.bx-ring.msedge.net'  # 已生效
@@ -59,7 +58,6 @@ payload:
   - '+.cdn.cookielaw.org'  # 已生效
   - '+.cdn.ohmyposh.dev'  # 已生效
   - '+.cdn.shopify.com'  # 已生效
-  - '+.cf.xiu2.xyz'  # 已生效
   - '+.checkappexec.microsoft.com'  # 已生效
   - '+.clearance.deepl.com'  # 已生效
   - '+.collections.mp.microsoft.com'  # 已生效
@@ -85,7 +83,6 @@ payload:
   - '+.jvxpxl.marriott.com'  # 已生效
   - '+.licensing.mp.microsoft.com'  # 已生效
   - '+.login-wall.deepl.com'  # 已生效
-  - '+.login.live.com'  # 已生效
   - '+.login.microsoftonline.com'  # 已生效
   - '+.matomo.52cebu.com'  # 已生效
   - '+.media.licdn.com'  # 已生效
@@ -105,10 +102,10 @@ payload:
   - '+.sdk.iad-05.braze.com'  # 已生效
   - '+.sentry.52cebu.com'  # 已生效
   - '+.static.licdn.com'  # 已生效
-  - '+.static.zdassets.com'  # 已生效
   - '+.storage.live.com'  # 已生效
   - '+.substrate.office.com'  # 已生效
   - '+.t-ring.msedge.net'  # 已生效
+  - '+.test.xquic.com'  # 已生效
   - '+.tracking.52cebu.com'  # 已生效
   - '+.w.7rs.net'  # 已生效
   - '+.w.deepl.com'  # 已生效
