@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-27 20:45:23
+# updated: 2026-12-28 23:00:25
   # ===== 国内服务器 =====
   - '+.account.windinput.com'  # 已生效
   - '+.analysistx.leadscloud.com'  # 已生效
@@ -51,6 +51,7 @@ payload:
   - '+.auth.bricsys.com'  # 已生效
   - '+.av-build-tel-api-v1.avaloniaui.net'  # 已生效
   - '+.baby-incentives-counseling-intro.trycloudflare.com'  # 已生效
+  - '+.bfkhnurfdyd056lj.test.resolver.perfops.net'  # 已生效
   - '+.billing.dedirock.com'  # 已生效
   - '+.bricscad.octave.com'  # 已生效
   - '+.browser.sentry-cdn.com'  # 已生效
@@ -94,8 +95,10 @@ payload:
   - '+.index.crates.io'  # 已生效
   - '+.io.tradingeconomics.com'  # 已生效
   - '+.ita-free.www.deepl.com'  # 已生效
+  - '+.j4hcxekuvvn0mmns.test.resolver.perfops.net'  # 已生效
   - '+.js.sentry-cdn.com'  # 已生效
   - '+.jy7zpl930n3l5vx6.click.mailersend.net'  # 已生效
+  - '+.knowledge.broadcom.com'  # 已生效
   - '+.lfs.cnb.build'  # 已生效
   - '+.ln-ring.msedge.net'  # 已生效
   - '+.login.live.com'  # 已生效
@@ -152,6 +155,7 @@ payload:
   - '+.vsblobprodscussu5shard42.blob.core.windows.net'  # 已生效
   - '+.widget.announcekit.app'  # 已生效
   - '+.www.bestpractices.dev'  # 已生效
+  - '+.www.broadcom.com'  # 已生效
   - '+.www.favicon.vip'  # 已生效
   - '+.www.freedidi.com'  # 已生效
   - '+.www.gamer520.com'  # 已生效
@@ -161,6 +165,7 @@ payload:
   - '+.www.theaudiodb.com'  # 已生效
   - '+.www.xdgame.com'  # 已生效
   - '+.ye2.c.lencr.org'  # 已生效
+  - '+.z8veu18l80as8fvq.test.resolver.perfops.net'  # 已生效
   - 'aka.ms'  # 已生效
   - 'anotherdayu.com'  # 已生效
   - 'clipy.online'  # 已生效
