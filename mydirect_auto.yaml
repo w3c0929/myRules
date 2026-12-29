@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-28 23:00:25
+# updated: 2026-12-29 13:50:15
   # ===== 国内服务器 =====
   - '+.account.windinput.com'  # 已生效
   - '+.analysistx.leadscloud.com'  # 已生效
@@ -96,6 +96,7 @@ payload:
   - '+.io.tradingeconomics.com'  # 已生效
   - '+.ita-free.www.deepl.com'  # 已生效
   - '+.j4hcxekuvvn0mmns.test.resolver.perfops.net'  # 已生效
+  - '+.jpg.girigirilove.net'  # 已生效
   - '+.js.sentry-cdn.com'  # 已生效
   - '+.jy7zpl930n3l5vx6.click.mailersend.net'  # 已生效
   - '+.knowledge.broadcom.com'  # 已生效
