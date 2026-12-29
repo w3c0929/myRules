@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-28 14:57:06
+# updated: 2026-12-29 20:21:16
   # ===== 国内服务器 =====
   - '+.a1-cn.versuni.plus'  # 已生效
   - '+.acc.eo.nextacgn.com'  # 已生效
@@ -10,8 +10,6 @@ payload:
   - '+.api.class.acagrid.com'  # 已生效
   - '+.api.mfcxing.com'  # 已生效
   - '+.app.32hike.com'  # 已生效
-  - '+.assets-mercury.mzstatic.com'  # 已生效
-  - '+.captive.apple.com'  # 已生效
   - '+.cos.mfcxing.com'  # 已生效
   - '+.coupon.api.nextacgn.com'  # 已生效
   - '+.cptopapi.campustop.net'  # 已生效
@@ -61,7 +59,6 @@ payload:
   - '+.checkappexec.microsoft.com'  # 已生效
   - '+.clearance.deepl.com'  # 已生效
   - '+.collections.mp.microsoft.com'  # 已生效
-  - '+.cpr.schemaplus.io'  # 已生效
   - '+.d26293160n38c.cloudfront.net'  # 已生效
   - '+.dcpd82sn86s25.cloudfront.net'  # 已生效
   - '+.dict.deepl.com'  # 已生效
@@ -76,6 +73,7 @@ payload:
   - '+.global-camscanner.onelink.me'  # 已生效
   - '+.graph.microsoft.com'  # 已生效
   - '+.gsp-ssl.ls.apple.com'  # 已生效
+  - '+.gspe79-ssl.ls.apple.com'  # 已生效
   - '+.gtm.deepl.com'  # 已生效
   - '+.images.ctfassets.net'  # 已生效
   - '+.ita-free.www.deepl.com'  # 已生效
