@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-29 20:21:16
+# updated: 2026-12-30 23:50:14
   # ===== 国内服务器 =====
   - '+.a1-cn.versuni.plus'  # 已生效
   - '+.acc.eo.nextacgn.com'  # 已生效
@@ -55,7 +55,6 @@ payload:
   - '+.cdn.clarip.com'  # 已生效
   - '+.cdn.cookielaw.org'  # 已生效
   - '+.cdn.ohmyposh.dev'  # 已生效
-  - '+.cdn.shopify.com'  # 已生效
   - '+.checkappexec.microsoft.com'  # 已生效
   - '+.clearance.deepl.com'  # 已生效
   - '+.collections.mp.microsoft.com'  # 已生效
@@ -72,7 +71,6 @@ payload:
   - '+.fp.msedge.net'  # 已生效
   - '+.global-camscanner.onelink.me'  # 已生效
   - '+.graph.microsoft.com'  # 已生效
-  - '+.gsp-ssl.ls.apple.com'  # 已生效
   - '+.gspe79-ssl.ls.apple.com'  # 已生效
   - '+.gtm.deepl.com'  # 已生效
   - '+.images.ctfassets.net'  # 已生效
@@ -105,7 +103,6 @@ payload:
   - '+.t-ring.msedge.net'  # 已生效
   - '+.test.xquic.com'  # 已生效
   - '+.tracking.52cebu.com'  # 已生效
-  - '+.w.7rs.net'  # 已生效
   - '+.w.deepl.com'  # 已生效
   - '+.wetransfer.zendesk.com'  # 已生效
   - '+.wt-prod-useast1-storm.s3.us-east-1.amazonaws.com'  # 已生效
