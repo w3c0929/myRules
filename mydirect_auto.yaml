@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-29 13:50:15
+# updated: 2026-12-31 00:25:16
   # ===== 国内服务器 =====
   - '+.account.windinput.com'  # 已生效
   - '+.analysistx.leadscloud.com'  # 已生效
@@ -34,6 +34,7 @@ payload:
   # ===== 海外服务器 =====
   - '+.0353655954175547.hostedstatus.com'  # 已生效
   - '+.0p7kx4xkmm7g9yjr.click.mailersend.net'  # 已生效
+  - '+.0qmoa2fpnrum45fg.public.blob.vercel-storage.com'  # 已生效
   - '+.4.ipcheck.ing'  # 已生效
   - '+.aa015h6buqvih86i1.api.met.no'  # 已生效
   - '+.analytics.cloudc.one'  # 已生效
@@ -46,6 +47,7 @@ payload:
   - '+.api.tmdb.org'  # 已生效
   - '+.api.ucloud-global.com'  # 已生效
   - '+.api.wise.com'  # 已生效
+  - '+.aps1-1.relay.n0.iroh.link'  # 已生效
   - '+.artifacts-release.remyndai.com'  # 已生效
   - '+.assets.plex.tv'  # 已生效
   - '+.auth.bricsys.com'  # 已生效
