@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-30 23:50:14
+# updated: 2027-01-01 03:46:07
   # ===== 国内服务器 =====
   - '+.a1-cn.versuni.plus'  # 已生效
   - '+.acc.eo.nextacgn.com'  # 已生效
@@ -43,12 +43,12 @@ payload:
   # ===== 海外服务器 =====
   - '+.1qojio.cdn-settings.appsflyersdk.com'  # 已生效
   - '+.6b4124cea14c43f6a2cf9703a784c76a.apm.westeurope.azure.elastic-cloud.com'  # 已生效
+  - '+.aefd.nelreports.net'  # 已生效
   - '+.ai.52cebu.com'  # 已生效
   - '+.amap.onelink.me'  # 已生效
   - '+.analytics.appdome.com'  # 已生效
   - '+.api.frankfurter.app'  # 已生效
   - '+.api.ip.sb'  # 已生效
-  - '+.apple-relay.fastly-edge.com'  # 已生效
   - '+.arc-ring.msedge.net'  # 已生效
   - '+.arc.msn.com'  # 已生效
   - '+.bx-ring.msedge.net'  # 已生效
@@ -64,6 +64,7 @@ payload:
   - '+.displaycatalog.mp.microsoft.com'  # 已生效
   - '+.dual-s-ring.msedge.net'  # 已生效
   - '+.edge.microsoft.com'  # 已生效
+  - '+.ekr.zdassets.com'  # 已生效
   - '+.engage.cloudflareclient.com'  # 已生效
   - '+.errortracking.deepl.com'  # 已生效
   - '+.ev2-ring.msedge.net'  # 已生效
@@ -79,12 +80,11 @@ payload:
   - '+.jvxpxl.marriott.com'  # 已生效
   - '+.licensing.mp.microsoft.com'  # 已生效
   - '+.login-wall.deepl.com'  # 已生效
+  - '+.login.live.com'  # 已生效
   - '+.login.microsoftonline.com'  # 已生效
   - '+.matomo.52cebu.com'  # 已生效
   - '+.media.licdn.com'  # 已生效
-  - '+.mobile.events.data.microsoft.com'  # 已生效
   - '+.mr-prod-t.msedge.net'  # 已生效
-  - '+.network-stg.bazaarvoice.com'  # 已生效
   - '+.ohttp-relay-safebrowsing-chrome.google.fastly-edge.com'  # 已生效
   - '+.ott.deepl.com'  # 已生效
   - '+.outlook.live.com'  # 已生效
@@ -98,6 +98,7 @@ payload:
   - '+.sdk.iad-05.braze.com'  # 已生效
   - '+.sentry.52cebu.com'  # 已生效
   - '+.static.licdn.com'  # 已生效
+  - '+.static.zdassets.com'  # 已生效
   - '+.storage.live.com'  # 已生效
   - '+.substrate.office.com'  # 已生效
   - '+.t-ring.msedge.net'  # 已生效
