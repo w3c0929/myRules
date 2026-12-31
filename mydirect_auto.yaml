@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-31 00:25:16
+# updated: 2026-12-31 22:35:21
   # ===== 国内服务器 =====
   - '+.account.windinput.com'  # 已生效
   - '+.analysistx.leadscloud.com'  # 已生效
@@ -47,7 +47,6 @@ payload:
   - '+.api.tmdb.org'  # 已生效
   - '+.api.ucloud-global.com'  # 已生效
   - '+.api.wise.com'  # 已生效
-  - '+.aps1-1.relay.n0.iroh.link'  # 已生效
   - '+.artifacts-release.remyndai.com'  # 已生效
   - '+.assets.plex.tv'  # 已生效
   - '+.auth.bricsys.com'  # 已生效
@@ -114,6 +113,7 @@ payload:
   - '+.my.microsoftpersonalcontent.com'  # 已生效
   - '+.n8niostorageaccount.blob.core.windows.net'  # 已生效
   - '+.na-library.klarnaservices.com'  # 已生效
+  - '+.one-enlarge-coordinate-rec.trycloudflare.com'  # 已生效
   - '+.oneocsp.microsoft.com'  # 已生效
   - '+.outlook.office365.com'  # 已生效
   - '+.overturemaps-us-west-2.s3.us-west-2.amazonaws.com'  # 已生效
