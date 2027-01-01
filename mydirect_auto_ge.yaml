@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2027-01-01 03:46:07
+# updated: 2027-01-02 04:50:35
   # ===== 国内服务器 =====
   - '+.a1-cn.versuni.plus'  # 已生效
   - '+.acc.eo.nextacgn.com'  # 已生效
@@ -10,6 +10,7 @@ payload:
   - '+.api.class.acagrid.com'  # 已生效
   - '+.api.mfcxing.com'  # 已生效
   - '+.app.32hike.com'  # 已生效
+  - '+.assets-mercury.mzstatic.com'  # 已生效
   - '+.cos.mfcxing.com'  # 已生效
   - '+.coupon.api.nextacgn.com'  # 已生效
   - '+.cptopapi.campustop.net'  # 已生效
@@ -49,15 +50,16 @@ payload:
   - '+.analytics.appdome.com'  # 已生效
   - '+.api.frankfurter.app'  # 已生效
   - '+.api.ip.sb'  # 已生效
+  - '+.api.smoot.apple.com'  # 已生效
   - '+.arc-ring.msedge.net'  # 已生效
   - '+.arc.msn.com'  # 已生效
   - '+.bx-ring.msedge.net'  # 已生效
   - '+.cdn.clarip.com'  # 已生效
   - '+.cdn.cookielaw.org'  # 已生效
-  - '+.cdn.ohmyposh.dev'  # 已生效
   - '+.checkappexec.microsoft.com'  # 已生效
   - '+.clearance.deepl.com'  # 已生效
   - '+.collections.mp.microsoft.com'  # 已生效
+  - '+.config.edge.skype.com'  # 已生效
   - '+.d26293160n38c.cloudfront.net'  # 已生效
   - '+.dcpd82sn86s25.cloudfront.net'  # 已生效
   - '+.dict.deepl.com'  # 已生效
@@ -72,6 +74,7 @@ payload:
   - '+.fp.msedge.net'  # 已生效
   - '+.global-camscanner.onelink.me'  # 已生效
   - '+.graph.microsoft.com'  # 已生效
+  - '+.gsp-ssl.ls.apple.com'  # 已生效
   - '+.gspe79-ssl.ls.apple.com'  # 已生效
   - '+.gtm.deepl.com'  # 已生效
   - '+.images.ctfassets.net'  # 已生效
@@ -85,7 +88,6 @@ payload:
   - '+.matomo.52cebu.com'  # 已生效
   - '+.media.licdn.com'  # 已生效
   - '+.mr-prod-t.msedge.net'  # 已生效
-  - '+.ohttp-relay-safebrowsing-chrome.google.fastly-edge.com'  # 已生效
   - '+.ott.deepl.com'  # 已生效
   - '+.outlook.live.com'  # 已生效
   - '+.outlook.office.com'  # 已生效
@@ -108,10 +110,10 @@ payload:
   - '+.wetransfer.zendesk.com'  # 已生效
   - '+.wt-prod-useast1-storm.s3.us-east-1.amazonaws.com'  # 已生效
   - '+.www.deepl.com'  # 已生效
+  - '+.www.hilton.com'  # 已生效
   - '+.www.microsoft.com'  # 已生效
   - '+.www.scootersoftware.com'  # 已生效
   - '+.www2.deepl.com'  # 已生效
-  - '+.zero-trust-client.cloudflareclient.com'  # 已生效
   - '+.znkfy9-skadsdk.appsflyersdk.com'  # 已生效
   - 'alpinedentalshop.com'  # 已生效
   - 'athenadentalartsstudio.com'  # 已生效
