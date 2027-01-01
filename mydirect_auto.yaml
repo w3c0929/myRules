@@ -1,7 +1,7 @@
 payload:
 # 自动生成，请勿手改；手写规则放到 mydirect.yaml
 # 状态：已生效
-# updated: 2026-12-31 22:35:21
+# updated: 2027-01-02 00:20:11
   # ===== 国内服务器 =====
   - '+.account.windinput.com'  # 已生效
   - '+.analysistx.leadscloud.com'  # 已生效
@@ -125,6 +125,7 @@ payload:
   - '+.productionresultssa16.blob.core.windows.net'  # 已生效
   - '+.productionresultssa17.blob.core.windows.net'  # 已生效
   - '+.productionresultssa2.blob.core.windows.net'  # 已生效
+  - '+.register-interview-maintaining-institution.trycloudflare.com'  # 已生效
   - '+.rt.deepl-notifications.com'  # 已生效
   - '+.sdk.dv.socure.io'  # 已生效
   - '+.sdk.iad-07.braze.com'  # 已生效
@@ -169,8 +170,10 @@ payload:
   - '+.www.xdgame.com'  # 已生效
   - '+.ye2.c.lencr.org'  # 已生效
   - '+.z8veu18l80as8fvq.test.resolver.perfops.net'  # 已生效
+  - '1337x.pro'  # 已生效
   - 'aka.ms'  # 已生效
   - 'anotherdayu.com'  # 已生效
+  - 'btfox20.vip'  # 已生效
   - 'clipy.online'  # 已生效
   - 'dedirock.com'  # 已生效
   - 'freedidi.com'  # 已生效
@@ -183,6 +186,7 @@ payload:
   - 'ko-fi.com'  # 已生效
   - 'komistore.app'  # 已生效
   - 'lcstp.com'  # 已生效
+  - 'limetorrents.org'  # 已生效
   - 'loll.cc'  # 已生效
   - 'mail-tester.com'  # 已生效
   - 'napisy24.pl'  # 已生效
@@ -190,6 +194,7 @@ payload:
   - 'packagecontrol.io'  # 已生效
   - 'peskgames.com'  # 已生效
   - 'picsum.photos'  # 已生效
+  - 'pocketnt.com'  # 已生效
   - 'poqmqwkqld.com'  # 已生效
   - 'release-argus.io'  # 已生效
   - 'satellitemap.space'  # 已生效
@@ -200,4 +205,6 @@ payload:
   - 'szjhqakmq.com'  # 已生效
   - 'thedeepestsite.com'  # 已生效
   - 'vpsboy.top'  # 已生效
+  - 'xcili.net'  # 已生效
   - 'xyzyts.com'  # 已生效
+  - 'zzb06.top'  # 已生效
